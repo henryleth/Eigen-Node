@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Süper Kardeşler - Platform Oyunu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <div id="hud">
+      <div class="hud-item">SKOR: <span id="score">0</span></div>
+      <div class="hud-item">CAN: <span id="lives">3</span></div>
+      <div class="hud-item">DÜNYA: <span id="world">1-1</span></div>
+    </div>
+    <canvas id="game-canvas" width="960" height="560"></canvas>
+    <div id="overlay" class="overlay">
+      <div class="overlay-panel">
+        <h1 id="overlay-title">SÜPER KARDEŞLER</h1>
+        <p id="overlay-message">
+          Ok tuşları veya A/D ile yürü, Yukarı Ok / W / Boşluk ile zıpla.<br />
+          Düşmanların üstüne basarak onları yen, coinleri topla ve bayrağa ulaş!
+        </p>
+        <button id="overlay-button">BAŞLAT</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/input.js"></script>
+  <script src="js/level.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/enemy.js"></script>
+  <script src="js/coin.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
